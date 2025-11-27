@@ -1,0 +1,60 @@
+name: jmcxprj
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  lottie: ^3.3.2
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  flutter_facebook_auth: ^7.0.0
+  flutter_bloc: ^9.1.1
+  google_sign_in: ^6.1.5
+  cherry_toast: ^1.13.0
+  supabase_flutter: ^2.10.3
+  another_carousel_pro: ^1.0.2
+  google_nav_bar: ^5.0.7
+  pdfx: ^2.3.0
+  syncfusion_flutter_pdfviewer: ^31.2.10
+
+
+
+dev_dependencies:
+  flutter_native_splash: ^2.4.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/google.png
+    - assets/images/facebook.png
+    - assets/images/anm.lottie
+    - assets/images/courses.json
+    - assets/images/document.json
+    - assets/images/syl.json
+
+# 👇 put this block here (same indent level as flutter:)
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/jmc.png
+  branding: assets/images/branding.png
+  branding_mode: bottom
+  android: true
+  ios: true
+  android_12:
+    color: "#FFB6C1"
+    image: assets/images/jmc1.png
+    branding: assets/images/brand.png
+

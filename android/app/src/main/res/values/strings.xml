@@ -1,0 +1,7 @@
+<resources>
+    <!-- ✅ Replace with your own Facebook App ID -->
+    <string name="facebook_app_id">713346597900195</string>
+
+    <!-- ✅ The protocol scheme must start with "fb" + your App ID -->
+    <string name="fb_login_protocol_scheme">713346597900195</string>
+</resources>
